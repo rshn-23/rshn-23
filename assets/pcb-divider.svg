@@ -1,0 +1,24 @@
+<svg width="1200" height="44" viewBox="0 0 1200 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sig1 { stroke-dasharray: 70 1130; animation: run1 2.8s linear infinite; }
+      .sig2 { stroke-dasharray: 50 1150; animation: run2 3.4s linear infinite; }
+      @keyframes run1 { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+      @keyframes run2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 1200; } }
+    </style>
+  </defs>
+
+  
+  <path d="M 20 14 L 380 14 L 400 28 L 800 28 L 820 14 L 1180 14" stroke="#18181b" stroke-width="2" fill="none" />
+  <path d="M 20 30 L 360 30 L 380 16 L 820 16 L 840 30 L 1180 30" stroke="#18181b" stroke-width="1.5" fill="none" />
+
+  
+  <path class="sig1" d="M 20 14 L 380 14 L 400 28 L 800 28 L 820 14 L 1180 14" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" fill="none" />
+  <path class="sig2" d="M 20 30 L 360 30 L 380 16 L 820 16 L 840 30 L 1180 30" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" fill="none" />
+
+  
+  <circle cx="20" cy="14" r="4" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+  <circle cx="20" cy="30" r="3.5" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+  <circle cx="1180" cy="14" r="4" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+  <circle cx="1180" cy="30" r="3.5" fill="#09090b" stroke="#3f3f46" stroke-width="1.5" />
+</svg>
