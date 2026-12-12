@@ -5,18 +5,28 @@
 <br />
 
 <div align="center">
-  <a href="https://rshn-23.github.io/electronics_lab_breadboard_simulator/"><b>Breadboard Sim</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://rshn-23.github.io/chem-lab-simulator/"><b>Chem Lab Sim</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gr-roshan08/"><b>LinkedIn</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.instagram.com/roshanr_3/"><b>Instagram</b></a>
+  <a href="https://rshn-23.github.io/electronics_lab_breadboard_simulator/">
+    <img src="https://img.shields.io/badge/BREADBOARD_SIM-09090b?style=for-the-badge&logo=vercel&logoColor=38bdf8" height="28" />
+  </a>
+  &nbsp;
+  <a href="https://rshn-23.github.io/chem-lab-simulator/">
+    <img src="https://img.shields.io/badge/CHEM_LAB_SIM-09090b?style=for-the-badge&logo=vercel&logoColor=34d399" height="28" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/gr-roshan08/">
+    <img src="https://img.shields.io/badge/LINKEDIN-09090b?style=for-the-badge&logo=linkedin&logoColor=e4e4e7" height="28" />
+  </a>
+  &nbsp;
+  <a href="https://www.instagram.com/roshanr_3/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-09090b?style=for-the-badge&logo=instagram&logoColor=e4e4e7" height="28" />
+  </a>
 </div>
 
 <br />
 
----
+<div align="center">
+  <img src="./assets/pcb-divider.svg" width="100%" alt="PCB Trace Divider" />
+</div>
 
 ### `01 //` PROFILE
 
